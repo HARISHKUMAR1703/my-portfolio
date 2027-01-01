@@ -53,8 +53,6 @@ my-portfolio/
 
 ## 🔮 Future Improvements
 
-- 🌌 Refine background images and transitions for a consistent visual experience across desktop and mobile devices.
-- 💻 Further polish the Skills section with an improved layout, visual presentation, and interactive elements.
 - 📩 Further improve the Contact section and form experience.
 - 🗄️ Integrate a proper database to replace Google Sheets for storing contact form submissions.
 - 🚀 Add more projects and continuously improve the website structure and design.
