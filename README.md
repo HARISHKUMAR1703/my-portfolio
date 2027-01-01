@@ -45,7 +45,8 @@ my-portfolio/
 │   ├── w1.png
 │   ├── w2.png
 │   ├── w3.jpg
-│   └── w4.png
+│   ├── w4.jpg
+│   └── w5.png
 │
 └── README.md
 ```
