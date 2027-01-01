@@ -41,11 +41,12 @@ my-portfolio/
 ├── style.css
 ├── script.js
 ├── imgs/
-│   ├── logo.png
-│   ├── w1.png
+│   ├── sample.jpg
+│   ├── sample_1.jpg
+│   ├── w1.jpg
 │   ├── w2.png
-│   ├── w3.jpg
-│   ├── w4.jpg
+│   ├── w3.png
+│   ├── w4.png
 │   └── w5.png
 │
 └── README.md
